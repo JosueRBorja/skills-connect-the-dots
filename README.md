@@ -9,6 +9,10 @@
 
 # Connect the dots in a GitHub repository
 
+`github-skills` · `github` · `issues`
+
+> El objetivo es reconstruir el contexto de una decisión a partir de las incidencias y los cambios relacionados.
+
 _Useful tips when navigating through your repository._
 
 </header>
